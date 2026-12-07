@@ -4,7 +4,7 @@
 
 С августа 2026 в Telegram появился новый тип прокси — **WEB**. Трафик MTProto идёт внутри обычного HTTPS/WebSocket к сайту, поэтому для провайдера такой прокси выглядит как посещение сайта. Ниже — практические заметки после месяца эксплуатации своего WEB-прокси для пользователей из России: что работает, что ломается и какие настройки реально влияют на скорость.
 
-> Хотите сначала просто попробовать, как это работает? Наш публичный сервер для проверки: **[webproxy.stream](https://webproxy.stream/)** — `tg://webproxy?server=webproxy.stream&secret=9fc8d7d1aeee614bd5fa3b760da44dd3`
+> Хотите сначала просто попробовать, как это работает? Наш публичный сервер для проверки: **[fern76.kalbas.com.vn](https://fern76.kalbas.com.vn/)** — `tg://webproxy?server=fern76.kalbas.com.vn&secret=9fc8d7d1aeee614bd5fa3b760da44dd3`
 
 ## Клиенты
 
@@ -75,7 +75,7 @@ tproxy-server отдаёт метрики на `admin_listen` (`/metrics`): `tpr
 
 Since August 2026 Telegram supports a new proxy type, **WEB**: MTProto travels inside ordinary HTTPS/WebSocket to a website, so to the network it looks like a site visit. Notes from a month of running one for users in Russia.
 
-> Want to try it first? Our public test server: **[webproxy.stream](https://webproxy.stream/)** — `tg://webproxy?server=webproxy.stream&secret=9fc8d7d1aeee614bd5fa3b760da44dd3`
+> Want to try it first? Our public test server: **[fern76.kalbas.com.vn](https://fern76.kalbas.com.vn/)** — `tg://webproxy?server=fern76.kalbas.com.vn&secret=9fc8d7d1aeee614bd5fa3b760da44dd3`
 
 **Clients:** Telegram Desktop 7.1+, Telegram for Android 12.10.4+, Telegram for iPhone 13.0+ (8 Oct 2026). Use `tg://webproxy?...` links; `https://t.me/webproxy?...` currently opens an unrelated channel in browsers.
 
